@@ -1,5 +1,4 @@
-# 구글 SignIn
-
+ 
 **1. 구글 콘솔에 앱을 등록한다.**
 - https://firebase.google.com/?platform=android
 
