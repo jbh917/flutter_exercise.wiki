@@ -1,7 +1,6 @@
 # **Using the Android, iOS library on the Flutter**
 
-- Flutter에서 메세지 수신 -> 네이티브 프로그래밍 언어(Java, Kotlin, Swift, Objective-C)를 사용하여 작성된 메소드에서 처리 \
--> 결과값을 Flutter로 다시 보냄  
+- Flutter에서 메세지 수신 -> 네이티브 프로그래밍 언어(Java, Kotlin, Swift, Objective-C)를 사용하여 작성된 메소드에서 처리 -> 결과값을 Flutter로 다시 보냄  
 
 - 메시지와 응답은 비동기적으로 전달  
 
